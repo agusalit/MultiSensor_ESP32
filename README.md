@@ -59,7 +59,7 @@ Use `sensor_test.ino` to verify hardware connections before running main code.
 
 ## Author
 
-Agus Alit - December 2024
+Agus Alit - December 2025
 
 ## License
 
